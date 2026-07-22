@@ -8,10 +8,10 @@ A small project-local rule set and docs that point at **only** the relevant part
 
 1. **Write purpose** — `docs/project-purpose.md` (or README section): what it is / is not.
 2. **Pin stack** — `docs/stack.md` listing technologies **and non-goals**.
-3. **Copy universal into rules** — adapt safety, communication, git, simplicity into `.cursor/rules/` (short files).
+3. **Create the local entrypoint** — adapt [`templates/AGENTS.md`](../templates/AGENTS.md) and/or a tool adapter.
 4. **Attach stack slices** — one rule or doc link per chosen stack file under `stacks/`.
 5. **Choose architecture** — one page from `architecture/choosing-architecture.md`; ignore unused patterns.
-6. **Set testing policy** — ask-first vs required (see `practices/testing.md`).
+6. **Set testing policy** — ask-first additions vs required additions; document how safe existing checks run (see `practices/testing.md`).
 7. **Document how to run** — Docker/make/host — one command cheat sheet.
 8. **Stop** — do not paste the whole wiki into the repo.
 
@@ -23,7 +23,7 @@ A small project-local rule set and docs that point at **only** the relevant part
 PHP, Laravel core
 No Livewire, no AdminLTE, no React
 Queue: yes | Scheduler: no
-Testing: ask-first
+Testing additions: ask-first
 ```
 
 **Marketing site**

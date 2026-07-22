@@ -7,15 +7,15 @@ For HTTP/JSON APIs (any backend stack).
 - Document endpoints, payloads, and error shapes
 - Prefer explicit versioning when external clients exist (`/v1`, …)
 - Breaking changes → new version or coordinated migration
-- Health check endpoint for deploy/load balancers
+- Health/readiness endpoints when the service's deployment or load balancer needs them
 
 ## Behavior
 
 - Validate input at the boundary
 - Stable error format
 - Authn/authz explicit (tokens, sessions, signed URLs — per project)
-- Idempotency for unsafe retries when the domain needs it
-- Pagination for lists
+- Idempotency for operations clients may retry when duplicate execution would be harmful
+- Pagination or explicit bounds for potentially large lists
 
 ## Security
 

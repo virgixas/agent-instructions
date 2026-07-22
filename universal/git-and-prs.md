@@ -7,21 +7,15 @@ Only commit or open a PR when the user asks.
 - Never update git config
 - Never force-push to `main` / `master`; warn if asked
 - Never skip hooks unless explicitly requested
-- Avoid `--amend` unless: user asked or a hook auto-fixed files, HEAD commit is yours from this session, and it is not pushed
-- If a commit fails a hook: fix and create a **new** commit
+- Avoid `--amend` unless the user asked, or a hook auto-fixed files and HEAD is an unpushed commit created by the agent in the current task
+- If a commit fails before it is created, fix the issue and retry. If the commit was created, amend only under the safe conditions above; otherwise create a new commit.
 - Do not commit secrets (`.env`, credentials, private keys)
 
 ## Commits
 
-Before committing, in parallel: `git status`, `git diff`, `git log` (match style).
+Before committing, inspect status, unstaged changes, staged changes, and recent commit-message style. Confirm the staged set contains only work intended for this task.
 
-```bash
-git commit -m "$(cat <<'EOF'
-Short why-focused message.
-
-EOF
-)"
-```
+Use a concise, why-focused commit message that matches the repository's conventions.
 
 Do not push unless asked.
 

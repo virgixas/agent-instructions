@@ -5,10 +5,11 @@ Baseline habits for any stack. Tighten per domain (payments, health, PII).
 ## Always
 
 - No secrets in git or client bundles
-- Validate/sanitize untrusted input
+- Validate untrusted input; encode output for its destination
+- Use parameterized queries or the stack's safe query APIs
 - Least privilege for DB users, tokens, and cloud roles
 - Safe defaults for cookies/sessions when using browser auth
-- Dependence on maintained packages; remove abandoned ones
+- Use maintained dependencies; remove abandoned ones
 
 ## Web apps
 

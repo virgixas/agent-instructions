@@ -30,5 +30,5 @@
 1. Pin PHP + Laravel versions
 2. List enabled extras (Livewire/queue/scheduler) and disabled ones
 3. Document command runner
-4. Set testing policy
+4. Set testing-addition policy and isolated test command
 5. Add Deployer/release docs only if deploying that way

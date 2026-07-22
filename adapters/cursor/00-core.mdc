@@ -1,0 +1,13 @@
+---
+description: Core project safety, scope, verification, and handoff rules
+globs:
+alwaysApply: true
+---
+
+- Follow the active task and the nearest applicable repository instructions.
+- Inspect relevant code and preserve unrelated user changes.
+- Use the project’s documented runtime and commands.
+- Make supporting changes needed to complete and verify the task; avoid unrelated cleanup.
+- Do not mutate shared data, deploy, push, or perform destructive git operations without explicit approval.
+- Run relevant existing checks only against a verified isolated environment.
+- Report changed areas, checks, unverified items, and material assumptions.

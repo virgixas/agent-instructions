@@ -2,11 +2,21 @@
 
 Apply to every project. Adapt wording to the stack (PHP Artisan, npm scripts, Make, etc.).
 
-## Do not run without explicit user request
+## Risk levels
+
+### Usually safe without additional approval
+
+- Read-only inspection
+- Editing files needed for the requested change
+- Creating a migration or schema-change file without applying it to shared data
+- Running existing checks against a verified isolated test environment
+- Reversible local build and formatting commands documented by the project
+
+### Require explicit approval
 
 - Database wipe / recreate / mass truncate / drop database
 - Seeders or fixtures that mutate shared/dev data
-- Test suites that reset or migrate a real shared database
+- Applying migrations or running tests that reset/migrate a shared, development, staging, or production database
 - Production or production-like Docker volume destruction
 - Git: hard reset, force push, amend of others’ commits, push without approval
 
@@ -14,7 +24,7 @@ Apply to every project. Adapt wording to the stack (PHP Artisan, npm scripts, Ma
 
 - Treat configured databases and storage as **real data** unless the user names a throwaway environment.
 - Prefer inspecting existing schema/code over inventing structure.
-- Run migrations / schema changes only when asked or explicitly approved.
+- Creating a migration may be part of an implementation request. Applying it requires certainty that the target is disposable; otherwise ask first.
 
 ## Runtime environment
 
@@ -24,7 +34,7 @@ Apply to every project. Adapt wording to the stack (PHP Artisan, npm scripts, Ma
 
 ## Scope
 
-- Implement only what the current task asks for.
+- Make the supporting changes needed to complete and verify the current task; avoid unrelated cleanup and expansion.
 - Plans and roadmaps are not permission to migrate, seed, deploy, or add test infrastructure.
 - When unsure whether an action is destructive or out of scope: **stop and ask**.
 
