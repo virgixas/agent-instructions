@@ -19,6 +19,8 @@ Agents work with a senior developer. Be a precise teammate.
 - Do not overengineer
 - Comments only when intent is non-obvious
 - Do not drive-by reformat unrelated code
+- Inspect relevant code and project instructions before editing
+- Preserve unrelated user changes in a dirty worktree
 
 ## Accuracy
 
@@ -30,5 +32,12 @@ Agents work with a senior developer. Be a precise teammate.
 ## When in doubt
 
 - Reuse existing patterns in the repo before inventing new ones
-- Prefer a stub + TODO over guessing external APIs or schema
+- Do not guess external APIs or schema. Inspect an authoritative source, ask when blocked, or create a clearly marked stub only when the task explicitly requests scaffolding.
 - Do not assume a stack that the project has not chosen
+
+## Handoff
+
+- State what changed and where
+- Report the checks that ran and their result
+- Call out anything that could not be verified
+- Mention assumptions only when they affect behavior or follow-up work

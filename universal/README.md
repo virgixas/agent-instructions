@@ -4,6 +4,7 @@ Stack-agnostic. Use these when writing project rules for any app — including o
 
 | Doc | Purpose |
 |-----|---------|
+| [authority-and-precedence.md](./authority-and-precedence.md) | Which instruction or project source wins when guidance differs |
 | [safety-and-scope.md](./safety-and-scope.md) | Destructive actions, data safety, stay in scope |
 | [communication.md](./communication.md) | How agents should communicate and write code |
 | [git-and-prs.md](./git-and-prs.md) | Commits and pull requests |

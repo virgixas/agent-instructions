@@ -4,31 +4,24 @@ For marketing pages, landings, and branded surfaces. **Skip** for API-only apps,
 
 ## Composition
 
-- First viewport = one composition (not a dashboard unless it is one)
-- Brand/product name is a hero-level signal, not only nav text
-- Hero budget: brand, one headline, one short supporting line, one CTA group, one dominant image
-- No promo clutter, stat strips, or overlay badges on the hero
+- Give each page and section a clear primary job
+- Establish a readable information hierarchy and an obvious primary action
+- Keep the first viewport focused on the product’s most important message or task
 
 ## Visual
 
-- Expressive typography; avoid generic default font stacks when doing branded work
-- Atmosphere via gradients, imagery, or subtle pattern — not only flat fill
-- Landings: full-bleed hero visual by default
-- Default: no cards; cards only when they wrap real interaction
-- One job per section
-
-## Avoid common AI-default looks
-
-- Purple-on-white / purple-indigo gradients as a reflex
-- Warm cream + terracotta + serif cliché
-- Dense “broadsheet” rule-heavy layouts without reason
-- Glow stacks, pill spam, emoji decoration as filler
+- Use typography, spacing, color, and imagery consistently with the brand
+- Prefer project design tokens over one-off values
+- Use cards, full-bleed imagery, gradients, or other devices only when they support the content and hierarchy
 
 ## Motion and responsive
 
 - A few intentional motions beat constant noise
 - Must work on desktop and mobile
+- Respect reduced-motion preferences and keyboard navigation
 
 ## Existing design systems
 
 If the project already has AdminLTE/Bootstrap/Tailwind kit patterns for an app shell, follow those — do not apply marketing-hero rules to dense admin screens.
+
+For optional aesthetic defaults for greenfield branded work, see [`profiles/virgixas-frontend-style.md`](../profiles/virgixas-frontend-style.md).

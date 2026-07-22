@@ -4,11 +4,17 @@
 
 | Policy | Meaning |
 |--------|---------|
-| **Ask-first** | Do not add or run tests unless the user asks |
+| **Ask-first additions** | Do not add new tests unless the user asks; existing safe checks may run |
 | **Required for changes** | Tests expected for touched behavior |
 | **Critical paths only** | Auth, payments, data integrity covered; UI optional |
 
-There is no universal “always write tests” rule across all personal/small projects. The project rule must state the policy.
+There is no universal “always write tests” rule across all personal/small projects. The project rule must state the policy for **adding** tests.
+
+## Running existing checks
+
+- Run relevant existing checks when their environment is verified as isolated and the cost is proportionate to the change.
+- If a test command may mutate shared data, consume paid services, or take unusually long, ask first.
+- If checks cannot run, report that clearly instead of implying the change is verified.
 
 ## Safety (any policy)
 

@@ -33,7 +33,7 @@ In project rules or `docs/stack.md`:
 
 ```markdown
 ## Stack
-- PHP 8.4, Laravel 12
+- PHP 8.x, Laravel 12.x (illustrative; use the target project's actual versions)
 - Blade (no Livewire)
 - Tailwind CSS
 - Docker Compose
@@ -43,3 +43,5 @@ In project rules or `docs/stack.md`:
 ```
 
 Then agents load only the matching wiki pages.
+
+Treat executable configuration, manifests, lockfiles, and runtime files as authoritative for exact installed versions. Keep prose focused on supported majors, constraints, and intentional non-goals.
